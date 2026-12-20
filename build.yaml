@@ -19,7 +19,7 @@ include:
 
 include:
   - board: seeeduino_xiao_ble
-    shield: corne_dongle_xiao dongle_display
+    shield: corne_dongle_xiao nice_view_adapter dongle_display_view_seeeduino_xiao_ble
     artifact-name: nice_corne_dongle_oled
     snippet: studio-rpc-usb-uart
   # - board: nice_nano_v2
